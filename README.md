@@ -6,6 +6,6 @@
 
 | 学习笔记 | 实验源码 | 主要收获 |
 | --- | --- | --- |
-| [Task01 · 认识智能体](./chapters/chapter01/README.md) | [杭州两日游助手](./chapters/chapter01/travel_assistant/main.py) | 跟踪一条步行限制如何进入上下文，理解 Agent Loop 和 Harness 的分工 |
+| [Task01 · 认识智能体](./chapters/chapter01/Task01-认识智能体.md) | [杭州两日游助手](./chapters/chapter01/travel_assistant/main.py) | 跟踪一条步行限制如何进入上下文，理解 Agent Loop 和 Harness 的分工 |
 
 各章配套代码改编自 Datawhale How-Agentic，沿用 [CC BY-NC-SA 4.0](./chapters/LICENSE)。具体改动见各章笔记。
